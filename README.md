@@ -2,7 +2,7 @@
 
 ECMonitor is an auditable literature-to-evidence workflow for emerging-contaminant monitoring research. This repository contains the source code, versioned contracts, documentation, and small illustrative examples for the current release candidate.
 
-**[ECMonitor website](https://eco-website.pages.dev/)** · [Website methodology](https://eco-website.pages.dev/methodology/) · [Runnable harness](harness/) · [Published-literature examples](examples/benchmark-instances/)
+**[ECMonitor website](https://eco-website.pages.dev/)** · [Website methodology](https://eco-website.pages.dev/methodology/) · [Daily screening logs](daily-logs/) · [Runnable harness](harness/) · [Published-literature examples](examples/benchmark-instances/)
 
 The website is the live data-browsing entry point. Its records and totals can change over time; the files in this repository are not a copy of the live database. See [how the repository and website relate](docs/data-portal.md). Manuscript-related retrieval records, model inputs and analysis code are archived under [manuscript materials](paper-materials/).
 
@@ -29,6 +29,10 @@ For setup, commands, and operational limits, begin with the [harness README](har
 ## Literature examples
 
 [`examples/benchmark-instances/`](examples/benchmark-instances/) introduces three published studies in *Nature Geoscience*, *Science Advances*, and *Environmental Science & Technology*. ECMonitor has been used to reconstruct literature-linked records associated with these sources. The example files show formats and source context; they are neither complete reconstructed datasets nor a quantitative evaluation. Detailed results will be reported with the manuscript.
+
+## Daily screening & audit logs
+
+[`daily-logs/`](daily-logs/) publishes the rolling public ledger for the automated daily literature screening pipeline, including daily throughput ([`summary.csv`](daily-logs/summary.csv)), ISO-week summaries ([`weekly_summary.csv`](daily-logs/weekly_summary.csv)), and per-day screening & exclusion breakdowns ([`days/`](daily-logs/days/)). Only public bibliographic metadata, counts, and rule-based screening reasons are recorded; article PDFs, credentials, and private host logs are excluded.
 
 ## Public-source boundary
 

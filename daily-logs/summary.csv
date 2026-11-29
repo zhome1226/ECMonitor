@@ -1,0 +1,122 @@
+date,run_key,status,fetched,not_entered_review,skipped_already_processed,skipped_no_pdf,entered_review,excluded_at_review,pdf_ok,extracted_rows,passed_qc,rejected_qc,imported_references,inserted_records,top_rejection_reasons
+2026-11-29,20261129T000026Z_emerging-contaminants-surface-water-monitoring-concentration,partial,177,177,136,41,0,0,0,0,0,0,0,0,Already processed (136); No PDF (41)
+2026-11-28,20261128T000027Z_emerging-contaminants-surface-water-monitoring-concentration,partial,175,175,136,39,0,0,0,0,0,0,0,0,Already processed (136); No PDF (39)
+2026-11-27,20261127T000026Z_emerging-contaminants-surface-water-monitoring-concentration,partial,174,173,135,38,1,1,1,3,0,3,0,0,Already processed (135); No PDF (38); R1 (1)
+2026-11-26,20261126T000027Z_emerging-contaminants-surface-water-monitoring-concentration,partial,174,174,136,38,0,0,0,0,0,0,0,0,Already processed (136); No PDF (38)
+2026-11-25,20261125T000026Z_emerging-contaminants-surface-water-monitoring-concentration,partial,170,170,137,33,0,0,0,0,0,0,0,0,Already processed (137); No PDF (33)
+2026-11-24,20261124T000026Z_emerging-contaminants-surface-water-monitoring-concentration,partial,170,170,137,33,0,0,0,0,0,0,0,0,Already processed (137); No PDF (33)
+2026-11-23,20261123T000026Z_emerging-contaminants-surface-water-monitoring-concentration,failed,0,0,0,0,0,0,0,0,0,0,0,0,
+2026-11-22,20261122T000026Z_emerging-contaminants-surface-water-monitoring-concentration,partial,173,173,140,33,0,0,0,0,0,0,0,0,Already processed (140); No PDF (33)
+2026-11-21,20261121T000026Z_emerging-contaminants-surface-water-monitoring-concentration,partial,174,174,141,33,0,0,0,0,0,0,0,0,Already processed (141); No PDF (33)
+2026-11-20,20261120T000026Z_emerging-contaminants-surface-water-monitoring-concentration,partial,176,176,143,33,0,0,0,0,0,0,0,0,Already processed (143); No PDF (33)
+2026-11-19,20261119T000026Z_emerging-contaminants-surface-water-monitoring-concentration,failed,0,0,0,0,0,0,0,0,0,0,0,0,
+2026-11-18,20261118T000026Z_emerging-contaminants-surface-water-monitoring-concentration,partial,173,173,144,29,0,0,0,0,0,0,0,0,Already processed (144); No PDF (29)
+2026-11-17,20261117T000026Z_emerging-contaminants-surface-water-monitoring-concentration,partial,173,173,144,29,0,0,0,0,0,0,0,0,Already processed (144); No PDF (29)
+2026-11-16,20261116T000026Z_emerging-contaminants-surface-water-monitoring-concentration,partial,174,174,144,30,0,0,0,0,0,0,0,0,Already processed (144); No PDF (30)
+2026-11-15,20261115T000026Z_emerging-contaminants-surface-water-monitoring-concentration,completed,174,173,143,30,1,0,1,172,148,24,1,148,Already processed (143); No PDF (30)
+2026-11-14,20261114T000026Z_emerging-contaminants-surface-water-monitoring-concentration,partial,173,173,143,30,0,0,0,0,0,0,0,0,Already processed (143); No PDF (30)
+2026-11-13,20261113T000026Z_emerging-contaminants-surface-water-monitoring-concentration,partial,172,172,144,28,0,0,0,0,0,0,0,0,Already processed (144); No PDF (28)
+2026-11-12,20261112T000027Z_emerging-contaminants-surface-water-monitoring-concentration,partial,173,173,145,28,0,0,0,0,0,0,0,0,Already processed (145); No PDF (28)
+2026-11-11,20261111T000026Z_emerging-contaminants-surface-water-monitoring-concentration,partial,176,176,150,26,0,0,0,0,0,0,0,0,Already processed (150); No PDF (26)
+2026-11-10,20261110T000026Z_emerging-contaminants-surface-water-monitoring-concentration,completed,110,105,100,5,1,0,0,0,0,0,1,11,Already processed (100); No PDF (5)
+2026-11-09,20261109T000026Z_emerging-contaminants-surface-water-monitoring-concentration,interrupted,41,34,0,34,7,7,7,29,0,29,0,0,No PDF (34); R1 (4); R4 (3)
+2026-11-08,20261108T000026Z_emerging-contaminants-surface-water-monitoring-concentration,partial,314,314,312,2,0,0,0,0,0,0,0,0,Already processed (312); No PDF (2)
+2026-11-07,20261107T020809Z_emerging-contaminants-surface-water-monitoring-concentration,partial,313,313,313,0,0,0,0,0,0,0,0,0,Already processed (313)
+2026-11-06,20261106T000026Z_emerging-contaminants-surface-water-monitoring-concentration,partial,75,75,73,2,0,0,0,0,0,0,0,0,Already processed (73); No PDF (2)
+2026-11-05,20261105T000031Z_emerging-contaminants-surface-water-monitoring-concentration,partial,4,4,4,0,0,0,0,0,0,0,0,0,Already processed (4)
+2026-11-04,20261104T000059Z_emerging-contaminants-surface-water-monitoring-concentration,partial,307,305,298,7,2,2,2,13,0,13,0,0,Already processed (298); No PDF (7); R4 (1)
+2026-11-03,20261103T000019Z_emerging-contaminants-surface-water-monitoring-concentration,partial,36,34,34,0,2,2,2,13,0,0,0,0,Already processed (34); R4 (2)
+2026-11-02,20261102T000019Z_emerging-contaminants-surface-water-monitoring-concentration,partial,27,27,27,0,0,0,0,0,0,0,0,0,Already processed (27)
+2026-11-01,20261101T000018Z_emerging-contaminants-surface-water-monitoring-concentration,partial,28,27,24,3,1,1,1,11,0,0,0,0,Already processed (24); No PDF (3); R4 (1)
+2026-10-31,20261031T000019Z_emerging-contaminants-surface-water-monitoring-concentration,partial,80,79,79,0,1,1,1,43,0,40,0,0,Already processed (79); R1 (1)
+2026-10-30,20261030T000018Z_emerging-contaminants-surface-water-monitoring-concentration,partial,302,299,282,17,3,3,3,11,0,0,0,0,Already processed (282); No PDF (17); R4 (3)
+2026-10-29,20261029T000018Z_emerging-contaminants-surface-water-monitoring-concentration,partial,303,252,226,26,31,31,31,231,0,50,0,0,Already processed (226); No PDF (26); R4 (24)
+2026-10-28,20261028T000018Z_emerging-contaminants-surface-water-monitoring-concentration,partial,88,88,86,2,0,0,0,0,0,0,0,0,Already processed (86); No PDF (2)
+2026-10-27,20261027T000018Z_emerging-contaminants-surface-water-monitoring-concentration,partial,72,70,62,8,2,2,2,8,0,0,0,0,Already processed (62); No PDF (8); R4 (2)
+2026-10-26,20261026T065735Z_emerging-contaminants-surface-water-monitoring-concentration,partial,209,145,42,103,55,55,55,977,0,292,0,0,No PDF (103); Already processed (42); R4 (39)
+2026-10-25,20261025T004317Z_emerging-contaminants-surface-water-monitoring-concentration,interrupted,0,0,0,0,0,0,0,0,0,0,0,0,
+2026-10-23,20261023T132314Z_emerging-contaminants-surface-water-monitoring-concentration,partial,93,74,7,67,19,19,19,0,0,0,0,0,No PDF (67); R1 (18); Already processed (7)
+2026-10-21,20261021T105448Z_emerging-contaminants-surface-water-monitoring-concentration,failed,0,0,0,0,0,0,0,0,0,0,0,0,
+2026-10-20,20261020T062221Z_emerging-contaminants-surface-water-monitoring-concentration,failed,0,0,0,0,0,0,0,0,0,0,0,0,
+2026-10-19,20261019T000152Z_emerging-contaminants-surface-water-monitoring-concentration,failed,0,0,0,0,0,0,0,0,0,0,0,0,
+2026-10-15,20261015T000628Z_emerging-contaminants-surface-water-monitoring-concentration,failed,0,0,0,0,0,0,0,0,0,0,0,0,
+2026-10-14,20261014T000111Z_emerging-contaminants-surface-water-monitoring-concentration,partial,92,67,7,60,25,25,25,0,0,0,0,0,No PDF (60); R4 (25); Already processed (7)
+2026-10-13,20261013T000051Z_emerging-contaminants-surface-water-monitoring-concentration,completed,92,65,6,59,27,26,26,0,0,0,1,3,No PDF (59); R1 (18); R4 (8)
+2026-09-28,20260928T024345Z_emerging-contaminants-surface-water-monitoring-concentration,failed,0,0,0,0,0,0,0,0,0,0,0,0,
+2026-09-27,20260927T040229Z_emerging-contaminants-surface-water-monitoring-concentration,failed,0,0,0,0,0,0,0,0,0,0,0,0,
+2026-09-26,20260926T102058Z_emerging-contaminants-surface-water-monitoring-concentration,failed,0,0,0,0,0,0,0,0,0,0,0,0,
+2026-09-17,20260917T000054Z_emerging-contaminants-surface-water-monitoring-concentration,failed,0,0,0,0,0,0,0,0,0,0,0,0,
+2026-09-16,20260916T000054Z_emerging-contaminants-surface-water-monitoring-concentration,failed,0,0,0,0,0,0,0,0,0,0,0,0,
+2026-09-15,20260915T000110Z_emerging-contaminants-surface-water-monitoring-concentration,failed,0,0,0,0,0,0,0,0,0,0,0,0,
+2026-09-14,20260914T000055Z_emerging-contaminants-surface-water-monitoring-concentration,failed,0,0,0,0,0,0,0,0,0,0,0,0,
+2026-09-13,20260913T000059Z_emerging-contaminants-surface-water-monitoring-concentration,failed,0,0,0,0,0,0,0,0,0,0,0,0,
+2026-09-12,20260912T000054Z_emerging-contaminants-surface-water-monitoring-concentration,failed,0,0,0,0,0,0,0,0,0,0,0,0,
+2026-09-11,20260911T000055Z_emerging-contaminants-surface-water-monitoring-concentration,failed,0,0,0,0,0,0,0,0,0,0,0,0,
+2026-09-10,20260910T000232Z_emerging-contaminants-surface-water-monitoring-concentration,failed,0,0,0,0,0,0,0,0,0,0,0,0,
+2026-09-08,20260908T095152Z_emerging-contaminants-surface-water-monitoring-concentration,failed,0,0,0,0,0,0,0,0,0,0,0,0,
+2026-08-25,20260825T022045Z_emerging-contaminants-surface-water-monitoring-concentration,partial,91,68,6,62,23,23,23,0,0,0,0,0,No PDF (62); R1 (23); Already processed (6)
+2026-07-12,20260712T000055Z_emerging-contaminants-surface-water-monitoring-concentration,partial,92,64,6,58,28,28,28,0,0,0,0,0,No PDF (58); R4 (28); Already processed (6)
+2026-07-09,20260709T003602Z_emerging-contaminants-surface-water-monitoring-concentration,partial,90,62,6,56,28,28,28,0,0,0,0,0,No PDF (56); R4 (22); R1 (6)
+2026-07-08,20260708T055849Z_emerging-contaminants-surface-water-monitoring-concentration,partial,90,67,6,61,23,23,23,0,0,0,0,0,No PDF (61); R1 (21); Already processed (6)
+2026-07-05,20260705T000001Z_emerging-contaminants-surface-water-monitoring-concentration,failed,0,0,0,0,0,0,0,0,0,0,0,0,
+2026-07-04,20260704T000001Z_emerging-contaminants-surface-water-monitoring-concentration,failed,0,0,0,0,0,0,0,0,0,0,0,0,
+2026-07-03,20260703T000001Z_emerging-contaminants-surface-water-monitoring-concentration,failed,0,0,0,0,0,0,0,0,0,0,0,0,
+2026-07-02,20260702T000001Z_emerging-contaminants-surface-water-monitoring-concentration,failed,0,0,0,0,0,0,0,0,0,0,0,0,
+2026-07-01,20260701T010333Z_emerging-contaminants-surface-water-monitoring-concentration,failed,0,0,0,0,0,0,0,0,0,0,0,0,
+2026-06-30,20260630T000036Z_emerging-contaminants-surface-water-monitoring-concentration,failed,0,0,0,0,0,0,0,0,0,0,0,0,
+2026-06-29,20260629T000058Z_emerging-contaminants-surface-water-monitoring-concentration,failed,0,0,0,0,0,0,0,0,0,0,0,0,
+2026-06-27,20260627T000029Z_emerging-contaminants-surface-water-monitoring-concentration,failed,0,0,0,0,0,0,0,0,0,0,0,0,
+2026-06-26,20260626T000013Z_emerging-contaminants-surface-water-monitoring-concentration,failed,0,0,0,0,0,0,0,0,0,0,0,0,
+2026-06-25,20260625T000013Z_emerging-contaminants-surface-water-monitoring-concentration,partial,91,64,7,57,27,27,27,0,0,0,0,0,No PDF (57); R4 (20); R1 (7)
+2026-06-24,20260624T000051Z_emerging-contaminants-surface-water-monitoring-concentration,partial,91,65,7,58,26,26,26,0,0,0,0,0,No PDF (58); R4 (16); R1 (10)
+2026-06-23,20260623T000041Z_emerging-contaminants-surface-water-monitoring-concentration,failed,0,0,0,0,0,0,0,0,0,0,0,0,
+2026-06-20,20260620T000023Z_emerging-contaminants-surface-water-monitoring-concentration,failed,0,0,0,0,0,0,0,0,0,0,0,0,
+2026-06-19,20260619T000023Z_emerging-contaminants-surface-water-monitoring-concentration,partial,90,12,7,5,78,78,78,0,0,0,0,0,R4 (77); Already processed (7); No PDF (5)
+2026-06-18,20260618T000055Z_emerging-contaminants-surface-water-monitoring-concentration,partial,89,12,7,5,77,77,77,0,0,0,0,0,R4 (71); Already processed (7); R1 (6)
+2026-06-17,20260617T000055Z_emerging-contaminants-surface-water-monitoring-concentration,partial,89,10,7,3,79,79,79,0,0,0,0,0,R4 (79); Already processed (7); No PDF (3)
+2026-06-16,20260616T000013Z_emerging-contaminants-surface-water-monitoring-concentration,partial,89,9,7,2,80,80,80,0,0,0,0,0,R4 (65); R1 (15); Already processed (7)
+2026-06-15,20260615T000013Z_emerging-contaminants-surface-water-monitoring-concentration,failed,0,0,0,0,0,0,0,0,0,0,0,0,
+2026-06-14,20260614T000013Z_emerging-contaminants-surface-water-monitoring-concentration,partial,90,11,7,4,79,79,79,0,0,0,0,0,R4 (64); R1 (15); Already processed (7)
+2026-06-13,20260613T000013Z_emerging-contaminants-surface-water-monitoring-concentration,partial,86,18,7,11,68,68,68,0,0,0,0,0,R1 (40); R4 (28); No PDF (11)
+2026-06-12,20260612T011644Z_emerging-contaminants-surface-water-monitoring-concentration,partial,86,58,7,51,28,28,28,0,0,0,0,0,No PDF (51); R4 (26); Already processed (7)
+2026-06-10,20260610T103042Z_emerging-contaminants-surface-water-monitoring-concentration,partial,85,59,7,52,26,26,26,0,0,0,0,0,No PDF (52); R4 (20); Already processed (7)
+2026-06-07,20260607T000022Z_emerging-contaminants-surface-water-monitoring-concentration,completed,68,48,6,42,20,19,19,0,0,0,1,1,No PDF (42); R1 (17); Already processed (6)
+2026-06-06,20260606T044257Z_emerging,completed,6,1,0,1,1,0,0,0,0,0,1,3,No PDF (1)
+2026-06-04,20260604T001455Z_emerging-contaminants-surface-water-monitoring-concentration,partial,17,15,0,15,2,2,1,0,0,0,1,0,No PDF (15); R4 (1); Already processed (1)
+2026-06-03,20260603T000002Z_emerging-contaminants-surface-water-monitoring-concentration,partial,17,15,0,15,2,2,1,0,0,0,1,0,No PDF (15); R4 (1); Already processed (1)
+2026-06-02,20260602T000047Z_emerging-contaminants-surface-water-monitoring-concentration,partial,16,14,0,14,2,2,1,0,0,0,1,0,No PDF (14); R4 (1); Already processed (1)
+2026-06-01,20260601T000047Z_emerging-contaminants-surface-water-monitoring-concentration,partial,16,14,0,14,2,2,1,0,0,0,1,0,No PDF (14); R4 (1); Already processed (1)
+2026-05-31,20260531T000047Z_emerging-contaminants-surface-water-monitoring-concentration,partial,16,14,0,14,2,2,1,0,0,0,1,0,No PDF (14); R4 (1); Already processed (1)
+2026-05-30,20260530T000047Z_emerging-contaminants-surface-water-monitoring-concentration,failed,0,0,0,0,0,0,0,0,0,0,0,0,
+2026-05-29,20260529T000047Z_emerging-contaminants-surface-water-monitoring-concentration,partial,16,14,0,14,2,2,1,0,0,0,1,0,No PDF (14); R4 (1); Already processed (1)
+2026-05-28,20260528T000047Z_emerging-contaminants-surface-water-monitoring-concentration,partial,15,13,0,13,2,2,1,0,0,0,1,0,No PDF (13); R4 (1); Already processed (1)
+2026-05-27,20260527T000047Z_emerging-contaminants-surface-water-monitoring-concentration,partial,15,13,0,13,2,2,1,0,0,0,1,0,No PDF (13); R4 (1); Already processed (1)
+2026-05-26,20260526T000047Z_emerging-contaminants-surface-water-monitoring-concentration,partial,15,13,0,13,2,2,1,0,0,0,1,0,No PDF (13); R4 (1); Already processed (1)
+2026-05-25,20260525T000047Z_emerging-contaminants-surface-water-monitoring-concentration,partial,15,14,0,14,1,1,0,0,0,0,1,0,No PDF (14); Already processed (1)
+2026-05-24,20260524T000047Z_emerging-contaminants-surface-water-monitoring-concentration,partial,15,13,0,13,2,2,1,0,0,0,1,0,No PDF (13); R4 (1); Already processed (1)
+2026-05-23,20260523T000047Z_emerging-contaminants-surface-water-monitoring-concentration,partial,15,13,0,13,2,2,1,0,0,0,1,0,No PDF (13); R4 (1); Already processed (1)
+2026-05-21,20260521T000035Z_emerging-contaminants-surface-water-monitoring-concentration,partial,15,14,0,14,1,1,0,0,0,0,1,0,No PDF (14); Already processed (1)
+2026-05-20,20260520T000035Z_emerging-contaminants-surface-water-monitoring-concentration,partial,15,14,0,14,1,1,0,0,0,0,1,0,No PDF (14); Already processed (1)
+2026-05-19,20260519T000035Z_emerging-contaminants-surface-water-monitoring-concentration,partial,15,13,0,13,2,2,1,0,0,0,1,0,No PDF (13); R4 (1); Already processed (1)
+2026-05-18,20260518T000035Z_emerging-contaminants-surface-water-monitoring-concentration,partial,15,13,0,13,2,2,1,0,0,0,1,0,No PDF (13); R4 (1); Already processed (1)
+2026-05-17,20260517T000041Z_emerging-contaminants-surface-water-monitoring-concentration,partial,15,14,0,14,1,1,0,0,0,0,1,0,No PDF (14); Already processed (1)
+2026-05-16,20260516T000041Z_emerging-contaminants-surface-water-monitoring-concentration,failed,0,0,0,0,0,0,0,0,0,0,0,0,
+2026-05-15,20260515T000041Z_emerging-contaminants-surface-water-monitoring-concentration,partial,13,11,0,11,2,2,1,0,0,0,1,0,No PDF (11); R4 (1); Already processed (1)
+2026-05-14,20260514T000041Z_emerging-contaminants-surface-water-monitoring-concentration,partial,13,11,0,11,2,2,1,0,0,0,1,0,No PDF (11); R4 (1); Already processed (1)
+2026-05-13,20260513T000041Z_emerging-contaminants-surface-water-monitoring-concentration,partial,13,11,0,11,2,2,1,0,0,0,1,0,No PDF (11); R4 (1); Already processed (1)
+2026-05-12,20260512T000041Z_emerging-contaminants-surface-water-monitoring-concentration,partial,13,11,0,11,2,2,1,0,0,0,1,0,No PDF (11); R4 (1); Already processed (1)
+2026-05-11,20260511T000041Z_emerging-contaminants-surface-water-monitoring-concentration,partial,13,11,0,11,2,2,1,0,0,0,1,0,No PDF (11); R4 (1); Already processed (1)
+2026-05-10,20260510T000041Z_emerging-contaminants-surface-water-monitoring-concentration,partial,14,12,0,12,2,2,0,0,0,0,2,0,No PDF (12); Already processed (2)
+2026-05-09,20260509T000041Z_emerging-contaminants-surface-water-monitoring-concentration,partial,14,11,0,11,3,3,1,0,0,0,2,0,No PDF (11); Already processed (2); R4 (1)
+2026-05-08,20260508T000041Z_emerging-contaminants-surface-water-monitoring-concentration,partial,14,11,0,11,3,3,1,0,0,0,2,0,No PDF (11); Already processed (2); R4 (1)
+2026-05-07,20260507T000041Z_emerging-contaminants-surface-water-monitoring-concentration,partial,14,11,0,11,3,3,1,0,0,0,2,0,No PDF (11); Already processed (2); R4 (1)
+2026-05-06,20260506T000041Z_emerging-contaminants-surface-water-monitoring-concentration,partial,14,11,0,11,3,3,1,0,0,0,2,0,No PDF (11); Already processed (2); R4 (1)
+2026-05-05,20260505T000041Z_emerging-contaminants-surface-water-monitoring-concentration,failed,0,0,0,0,0,0,0,0,0,0,0,0,
+2026-05-04,20260504T000041Z_emerging-contaminants-surface-water-monitoring-concentration,partial,14,12,0,12,2,2,0,0,0,0,2,0,No PDF (12); Already processed (2)
+2026-05-03,20260503T000041Z_emerging-contaminants-surface-water-monitoring-concentration,partial,14,11,0,11,3,3,1,0,0,0,2,0,No PDF (11); Already processed (2); R4 (1)
+2026-05-02,20260502T000041Z_emerging-contaminants-surface-water-monitoring-concentration,partial,14,11,0,11,3,3,1,0,0,0,2,0,No PDF (11); Already processed (2); R4 (1)
+2026-05-01,20260501T000041Z_emerging-contaminants-surface-water-monitoring-concentration,partial,15,12,0,12,3,3,1,0,0,0,2,0,No PDF (12); Already processed (2); R4 (1)
+2026-04-30,20260430T000041Z_emerging-contaminants-surface-water-monitoring-concentration,partial,15,12,0,12,3,3,1,0,0,0,2,0,No PDF (12); Already processed (2); R4 (1)
+2026-04-29,20260429T081444Z_emerging-contaminants-surface-water-monitoring-concentration,completed,15,12,0,12,3,1,1,0,0,0,2,5,No PDF (12); R4 (1)
+2026-04-17,20260417T001529Z_新污染物,partial,20,0,0,0,5,5,0,0,0,0,0,0,R1 (5)
+2026-04-16,20260416T060559Z_新污染物,failed,0,0,0,0,0,0,0,0,0,0,0,0,
